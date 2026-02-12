@@ -1,5 +1,5 @@
 // dcj
-
+let dcjpassword: String = "123456".to_string();
 use std::{
     collections::{HashMap, HashSet},
     fs,
